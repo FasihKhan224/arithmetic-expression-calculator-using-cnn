@@ -20,10 +20,8 @@ CNN for classification of images.
 
 
 
-## Project Members
+## Project Member(s)
+ - Muhammad Fasihullah
 
- - Ahmed Saifullah (23P-0549)
- - Muhammad Fasihullah (23P-0627)
- - Muhammad Saif (23P-0512)
 
 
